@@ -20629,13 +20629,20 @@ function Qu() {
       }),
       (0, U.jsx)(`div`, {
         className: `pointer-events-none absolute left-0 right-0 top-0 z-20 px-5 pt-4 sm:px-8 sm:pt-5 md:px-12`,
-        children: (0, U.jsx)(`div`, {
-          className: `mx-auto flex w-full max-w-[1400px] items-center justify-end`,
-          children: (0, U.jsx)(`img`, {
-            src: `./images/logo.png`,
-            alt: `ADCB logo`,
-            className: `h-10 w-auto sm:h-13 md:h-16`,
-          }),
+        children: (0, U.jsxs)(`div`, {
+          className: `mx-auto flex w-full max-w-[1400px] items-center justify-between`,
+          children: [
+            (0, U.jsx)(`img`, {
+              src: `./images/vox-cinema-seeklogo.png`,
+              alt: `Reel Cinemas logo`,
+              className: `h-10 w-auto sm:h-14 md:h-16`,
+            }),
+            (0, U.jsx)(`img`, {
+              src: `./images/logo.png`,
+              alt: `ADCB logo`,
+              className: `h-10 w-auto sm:h-13 md:h-16`,
+            }),
+          ],
         }),
       }),
       x
